@@ -35,8 +35,6 @@ Diseñar y programar un sistema IoT con un ESP32 que:
 
 El pin DO del módulo LDR no se utiliza.
 
-![Circuito en Wokwi](docs/circuito.png)
-
 ## Funcionamiento general
 
 1. El ESP32 se conecta a la red WiFi simulada de Wokwi (`Wokwi-GUEST`).
@@ -84,8 +82,6 @@ El LED permanece encendido mientras alguna de las dos condiciones siga activa.
 6. Agregar gráficos con **Add Visualizations → Line Chart** (al menos uno para temperatura y otro para luminosidad).
 7. Para compartir el canal, en la pestaña **Sharing** elegir *Share channel view with everyone*.
 
-![Gráficos en ThingSpeak](docs/thingspeak.png)
-
 ## Instrucciones para ejecutar la simulación
 
 1. Crear un proyecto nuevo de **ESP32** en [wokwi.com](https://wokwi.com).
@@ -98,8 +94,6 @@ El LED permanece encendido mientras alguna de las dos condiciones siga activa.
 6. En el monitor serie debe aparecer `Conectado!` y luego `Enviado OK` cada 30 segundos. Los gráficos de ThingSpeak se actualizan con cada envío.
 
 Para probar el actuador, hacer clic en el DHT22 y subir la temperatura a 30 °C o más, o hacer clic en el módulo LDR y bajar la luz.
-
-![Monitor serie](docs/monitor-serie.png)
 
 ## Archivos del repositorio
 
@@ -117,5 +111,5 @@ El archivo `credenciales.h` contiene la Write API Key de ThingSpeak y **no se su
 
 ## Enlaces
 
-- Proyecto en Wokwi: *(pegar el enlace)*
-- Canal de ThingSpeak: *(pegar el enlace)*
+- Proyecto en Wokwi: https://wokwi.com/projects/481808879925408769
+- Canal de ThingSpeak: https://thingspeak.com/channels/3599407
