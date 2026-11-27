@@ -1,0 +1,4 @@
+const char* ssid        = "Wokwi-GUEST";      // Red WiFi simulada de Wokwi
+const char* password    = "";                 // Wokwi-GUEST no tiene contraseña
+unsigned long channelID = 0000000;            // Channel ID de tu canal de ThingSpeak
+const char* apiKey      = "TU_WRITE_API_KEY"; // Write API Key de tu canal
